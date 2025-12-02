@@ -1,5 +1,8 @@
+import HelloWorld from "./hello-world/comp";
+import RegTable from "./Table/reg-table";
+import RegForm from "./regform/register";
 function App() {
-  return <h1>Hello World</h1>;
+  return <HelloWorld />;
 }
 
 export default App;
