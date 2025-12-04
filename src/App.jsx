@@ -6,16 +6,20 @@ import { Practice } from "./test/practice";
 import { TrustedBy } from "./trustedby/trusted-by";
 import  ContactUs  from "./get-in-touch/contact-us";
 import { OurPromiseComponent } from "./our-promise/our-promise-component";
+import { Course } from "./our-courses/course";
 
 function App() {
   return (
     <div>
-      <Head />
+      {/* <Head />
       <VisMon />
       <CapSoule />
       <TrustedBy />
-      <ContactUs />
       <OurPromiseComponent />
+      <ContactUs /> */}
+
+      <Course/>
+      
 
 
 

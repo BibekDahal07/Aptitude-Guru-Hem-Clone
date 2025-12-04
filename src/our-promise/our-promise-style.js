@@ -184,29 +184,5 @@ export const OurPromiseStyle = styled.div`
     background: white;
   }
 
-  @media (max-width: 1024px) {
-    .promises {
-      gap: 1rem;
-      justify-content: center;
-    }
-    .promise-card {
-      max-width: 48%;
-    }
-  }
-
-  @media (max-width: 640px) {
-    .promise-card {
-      max-width: 100%; 
-    }
-    .title {
-      font-size: 32px;
-    }
-  }
-
-  @media (min-width: 1615px) {
-  .promises {
-    grid-template-columns: repeat(4, 1fr);
-  }
-
 }
 `;
